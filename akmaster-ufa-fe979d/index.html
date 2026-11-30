@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АкМастер — Уфа</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --accent: #1d4ed8; }
+    .btn-accent { background-color: var(--accent); }
+    .text-accent { color: var(--accent); }
+    .border-accent { border-color: var(--accent); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4 text-center">
+    Демо-концепт сайта и онлайн-записи для <strong>АкМастер</strong> (Уфа)
+  </div>
+
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <div>
+        <div class="font-bold text-lg tracking-tight">АкМастер</div>
+        <div class="text-xs text-slate-500">Автосервис • Уфа</div>
+      </div>
+      <div class="flex items-center gap-3">
+        
+        <a href="tel:+7 (347) 200-99-75" class="hidden sm:inline-block text-sm font-medium text-slate-700 hover:text-slate-950">
+          +7 (347) 200-99-75
+        </a>
+        
+        <a href="#booking" class="btn-accent text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm hover:opacity-90 transition">
+          Записаться онлайн
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-white border-b border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 py-16 sm:py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider text-accent bg-slate-100 px-3 py-1 rounded-full mb-4">
+            Уфа • автосервис
+          </span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight mb-4">
+            Профессиональный автосервис в Уфе с гарантией
+          </h1>
+          <p class="text-base text-slate-600 leading-relaxed mb-8">
+            Быстрый ремонт и честная диагностика вашего автомобиля по адресу ул. Менделеева, 134А. Вернем надежность вашему железу в день обращения.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#booking" class="btn-accent text-white font-semibold px-6 py-3 rounded-xl shadow-sm hover:opacity-90 transition">
+              Оставить заявку
+            </a>
+            
+            <a href="tel:+7 (347) 200-99-75" class="border border-slate-300 bg-white text-slate-800 font-semibold px-6 py-3 rounded-xl hover:bg-slate-50 transition">
+              Позвонить
+            </a>
+            
+          </div>
+        </div>
+        <div class="bg-slate-100 rounded-2xl p-6 sm:p-8 border border-slate-200 space-y-4">
+          <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider">Почему выбирают нас</div>
+          
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="font-semibold text-slate-900">Гарантия на все работы</div>
+            <div class="text-sm text-slate-600 mt-1">Предоставляем официальную гарантию на ремонт и установленные запчасти до 1 года.</div>
+          </div>
+          
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="font-semibold text-slate-900">Честные цены без навязывания</div>
+            <div class="text-sm text-slate-600 mt-1">Согласовываем с вами каждый этап и стоимость работ до начала ремонта.</div>
+          </div>
+          
+          <div class="bg-white rounded-xl p-4 border border-slate-200">
+            <div class="font-semibold text-slate-900">Собственный склад запчастей</div>
+            <div class="text-sm text-slate-600 mt-1">Большой выбор качественных расходных элементов и деталей в наличии и под заказ.</div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 py-14">
+      <h2 class="text-2xl font-bold tracking-tight mb-2">Основные услуги</h2>
+      <p class="text-sm text-slate-500 mb-8">Современное диагностическое оборудование и опытные мастера для решения любых проблем вашего автомобиля.</p>
+      <div class="grid sm:grid-cols-2 gap-5">
+        
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg text-slate-900">Компьютерная диагностика</h3>
+            <p class="text-sm text-slate-600 mt-2">Полная проверка электронных систем автомобиля и сброс ошибок.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-semibold text-accent">от 800 ₽</span>
+            <a href="#booking" class="text-sm font-medium text-slate-700 hover:underline">Записаться →</a>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg text-slate-900">Замена масла и фильтров</h3>
+            <p class="text-sm text-slate-600 mt-2">Быстрое обслуживание ДВС с заменой моторного масла и расходников.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-semibold text-accent">от 500 ₽</span>
+            <a href="#booking" class="text-sm font-medium text-slate-700 hover:underline">Записаться →</a>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg text-slate-900">Ремонт подвески и ходовой</h3>
+            <p class="text-sm text-slate-600 mt-2">Замена амортизаторов, рычагов, сайлентблоков и тормозных колодок.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-semibold text-accent">от 1200 ₽</span>
+            <a href="#booking" class="text-sm font-medium text-slate-700 hover:underline">Записаться →</a>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg text-slate-900">Регулировка развал-схождения</h3>
+            <p class="text-sm text-slate-600 mt-2">Современный 3D стенд для точной настройки геометрии колес.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-semibold text-accent">от 1400 ₽</span>
+            <a href="#booking" class="text-sm font-medium text-slate-700 hover:underline">Записаться →</a>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="booking" class="bg-white border-t border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight mb-3">Онлайн-запись без звонков</h2>
+          <p class="text-sm text-slate-600 mb-6">
+            Оставьте номер телефона — администратор свяжется с вами в течение 10 минут и подберёт удобное время.
+          </p>
+          <div class="space-y-2 text-sm text-slate-700">
+            <div><strong>Адрес:</strong> ул. Менделеева, 134А, Уфа</div>
+            <div><strong>Телефон:</strong> +7 (347) 200-99-75</div>
+            <div><strong>Город:</strong> Уфа</div>
+          </div>
+        </div>
+        <form onsubmit="event.preventDefault(); document.getElementById('form-ok').classList.remove('hidden');" class="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Ваше имя</label>
+            <input type="text" required placeholder="Например, Алексей" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-slate-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Телефон или Telegram</label>
+            <input type="text" required placeholder="+7 (999) 000-00-00" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-slate-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Комментарий / услуга</label>
+            <textarea rows="2" placeholder="Что нужно сделать и когда удобно" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-slate-400"></textarea>
+          </div>
+          <button type="submit" class="w-full btn-accent text-white font-semibold py-3 rounded-xl hover:opacity-90 transition">
+            Отправить заявку
+          </button>
+          <div id="form-ok" class="hidden text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3">
+            Демо-заявка принята! В рабочей версии она мгновенно уйдёт вам в Telegram или CRM.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 text-center text-xs text-slate-400">
+    АкМастер • Уфа • Демо-макет сайта
+  </footer>
+</body>
+</html>
